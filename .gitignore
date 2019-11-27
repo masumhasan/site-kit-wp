@@ -19,7 +19,6 @@ tmtags
 *.un~
 Session.vim
 *.swp
-.vscode
 
 # Mac OSX
 .DS_Store
@@ -34,3 +33,4 @@ Desktop.ini
 # Backstop
 tests/backstop/html_report/
 tests/backstop/tests/
+config.bat
